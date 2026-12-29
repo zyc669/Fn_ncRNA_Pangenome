@@ -1,0 +1,654 @@
+refseq_accession	assembly_status	assembly_level	completeness	contig_count	genome_size	species_ncbi
+GCF_000007325.1	current	Complete Genome	98.29	1	2174500	Fusobacterium nucleatum
+GCF_000153625.3	current	Chromosome	99.13	15	2441632	Fusobacterium polymorphum
+GCF_000158195.2	current	Scaffold	97.06	44	2671036	Fusobacterium mortiferum
+GCF_000158215.3	current	Scaffold	98.37	61	2546312	Fusobacterium periodonticum
+GCF_000158235.1	current	Scaffold	98.89	99	1930430	Fusobacterium gonidiaformans
+GCF_000158255.2	current	Scaffold	98.04	24	2271126	Fusobacterium vincentii
+GCF_000158275.2	current	Complete Genome	99.21	2	2514029	Fusobacterium animalis
+GCF_000158315.2	current	Scaffold	98.17	49	3487504	Fusobacterium ulcerans
+GCF_000158835.2	current	Scaffold	98.06	24	1698329	Fusobacterium gonidiaformans
+GCF_000159915.2	current	Scaffold	97.84	39	3299801	Fusobacterium varium
+GCF_000160475.1	current	Scaffold	98.88	143	2615003	Fusobacterium periodonticum
+GCF_000162235.2	current	Complete Genome	97.16	1	2268272	Fusobacterium vincentii
+GCF_000162355.2	current	Scaffold	99.84	18	2302090	Fusobacterium animalis
+GCF_000163915.2	current	Complete Genome	97.53	3	2190228	Fusobacterium vincentii
+GCF_000163935.1	current	Scaffold	99.76	80	2479455	Fusobacterium periodonticum
+GCF_000178895.1	current	Contig	99.05	67	2237034	Fusobacterium nucleatum
+GCF_000218645.2	current	Chromosome	98.38	2	2154007	Fusobacterium animalis
+GCF_000218655.1	current	Scaffold	96.91	81	2721023	Fusobacterium animalis
+GCF_000242975.1	current	Scaffold	99.75	39	2424697	Fusobacterium animalis
+GCF_000242995.2	current	Scaffold	99.37	38	3726942	Fusobacterium ulcerans
+GCF_000262225.1	current	Contig	93.08	45	2110802	Fusobacterium necrophorum
+GCF_000273605.1	current	Contig	99.75	5	2438048	Fusobacterium animalis
+GCF_000273625.1	current	Contig	99.44	4	2515488	Fusobacterium animalis
+GCF_000279975.1	current	Contig	96.12	198	1837113	Fusobacterium vincentii
+GCF_000292935.1	current	Contig	99.71	30	2361684	Fusobacterium hwasookii
+GCF_000292975.1	current	Contig	97.42	87	2166823	Fusobacterium necrophorum
+GCF_000297655.1	current	Scaffold	94.4	429	2574015	Fusobacterium periodonticum
+GCF_000347315.1	current	Contig	97.35	379	2069558	Fusobacterium nucleatum
+GCF_000381725.1	current	Scaffold	99.6	46	1941804	Fusobacterium russii
+GCF_000400875.1	current	Complete Genome	98.21	2	2275461	Fusobacterium animalis
+GCF_000455865.1	current	Contig	99.25	164	2280257	Fusobacterium hwasookii
+GCF_000455885.1	current	Contig	99.52	118	2465770	Fusobacterium hwasookii
+GCF_000455905.1	current	Contig	99.75	173	2362473	Fusobacterium hwasookii
+GCF_000455925.1	current	Contig	98.06	148	2441149	Fusobacterium hwasookii
+GCF_000455945.1	current	Contig	98.77	83	2162122	Fusobacterium nucleatum
+GCF_000455965.1	current	Contig	96.57	186	1989265	Fusobacterium vincentii
+GCF_000455985.1	current	Contig	98.16	123	2265718	Fusobacterium animalis
+GCF_000479205.1	current	Scaffold	98.86	76	2143762	Fusobacterium nucleatum
+GCF_000479265.1	current	Scaffold	98.49	83	2284954	Fusobacterium nucleatum
+GCF_000493815.1	current	Scaffold	95.58	757	2477971	Fusobacterium nucleatum
+GCF_000524215.1	current	Contig	99.05	155	2442599	Fusobacterium sp.
+GCF_000524235.1	current	Contig	99.05	87	2497272	Fusobacterium sp.
+GCF_000524395.1	current	Contig	98.81	87	2438137	Fusobacterium sp.
+GCF_000600355.1	current	Contig	93.95	40	2088497	Fusobacterium necrophorum
+GCF_000622045.1	current	Scaffold	98.01	21	2033981	Fusobacterium necrophorum
+GCF_000622245.1	current	Scaffold	98.77	27	2103008	Fusobacterium perfoetens
+GCF_000691645.1	current	Contig	93.85	235	2458422	Fusobacterium necrophorum
+GCF_000691745.1	current	Contig	95.25	226	2520807	Fusobacterium necrophorum
+GCF_001296085.1	current	Complete Genome	99.68	1	2549353	Fusobacterium animalis
+GCF_001296125.1	current	Complete Genome	98.01	1	2038535	Fusobacterium vincentii
+GCF_001296145.1	current	Complete Genome	98.89	1	2310804	Fusobacterium animalis
+GCF_001296165.1	current	Complete Genome	98.93	1	2227266	Fusobacterium nucleatum
+GCF_001433955.1	current	Complete Genome	99.68	3	2622370	Fusobacterium polymorphum
+GCF_001455085.1	current	Complete Genome	100	2	2430523	Fusobacterium hwasookii
+GCF_001455105.1	current	Complete Genome	99.52	2	2527063	Fusobacterium hwasookii
+GCF_001455125.1	current	Chromosome	99.44	4	2481490	Fusobacterium polymorphum
+GCF_001455145.1	current	Complete Genome	100	3	2531722	Fusobacterium hwasookii
+GCF_001457555.1	current	Complete Genome	99.6	2	2455060	Fusobacterium polymorphum
+GCF_001510735.1	current	Scaffold	98.76	4	2470675	Fusobacterium nucleatum
+GCF_001546395.1	current	Scaffold	99.37	117	1797919	Fusobacterium equinum
+GCF_001596475.1	current	Contig	98.28	62	2244163	Fusobacterium necrophorum
+GCF_001596485.1	current	Contig	94.08	117	2334503	Fusobacterium necrophorum
+GCF_001596495.1	current	Contig	92.84	38	1981459	Fusobacterium necrophorum
+GCF_001597305.1	current	Contig	97.4	36	2231951	Fusobacterium necrophorum
+GCF_001597315.1	current	Contig	92.67	83	2099301	Fusobacterium necrophorum
+GCF_001597325.1	current	Contig	96.16	56	2098951	Fusobacterium necrophorum
+GCF_001597335.1	current	Contig	95.73	32	2137371	Fusobacterium necrophorum
+GCF_001597385.1	current	Contig	92.25	37	2100099	Fusobacterium necrophorum
+GCF_001597395.1	current	Contig	95.26	49	2239285	Fusobacterium necrophorum
+GCF_001597405.1	current	Contig	98.28	70	2339372	Fusobacterium necrophorum
+GCF_001597445.1	current	Contig	98.28	46	2418865	Fusobacterium necrophorum
+GCF_001597475.1	current	Contig	97.87	51	2139316	Fusobacterium necrophorum
+GCF_001597485.1	current	Contig	92.68	105	2084658	Fusobacterium necrophorum
+GCF_001597525.1	current	Contig	92.25	45	2112695	Fusobacterium necrophorum
+GCF_001597545.1	current	Contig	98.28	72	2110484	Fusobacterium necrophorum
+GCF_001597565.1	current	Contig	98.19	47	2173839	Fusobacterium necrophorum
+GCF_001597575.1	current	Contig	92.27	56	2201834	Fusobacterium necrophorum
+GCF_001810475.1	current	Scaffold	99.37	338	3501669	Fusobacterium sp.
+GCF_001810995.1	current	Scaffold	100	121	2121738	Fusobacterium sp.
+GCF_001813745.1	current	Scaffold	99.76	134	2127181	Fusobacterium sp.
+GCF_001815715.1	current	Scaffold	99.29	178	2401628	Fusobacterium sp.
+GCF_001854465.1	current	Scaffold	99.57	62	2143397	Fusobacterium nucleatum
+GCF_002202115.1	current	Chromosome	99.44	1	2635767	Fusobacterium polymorphum
+GCF_002204435.1	current	Scaffold	98.49	11	2523644	Fusobacterium polymorphum
+GCF_002211605.1	current	Complete Genome	98.93	1	2233010	Fusobacterium nucleatum
+GCF_002211625.1	current	Complete Genome	99.76	1	2521394	Fusobacterium polymorphum
+GCF_002243405.1	current	Chromosome	99.26	80	2126947	Fusobacterium sp.
+GCF_002573475.1	current	Contig	99.76	4	2674036	Fusobacterium animalis
+GCF_002573625.1	current	Scaffold	98.16	16	2856440	Fusobacterium polymorphum
+GCF_002591465.1	current	Scaffold	100	54	2509794	Fusobacterium polymorphum
+GCF_002591475.1	current	Scaffold	99.13	58	2571390	Fusobacterium polymorphum
+GCF_002591505.1	current	Scaffold	99.05	44	2544849	Fusobacterium polymorphum
+GCF_002591515.1	current	Scaffold	98.33	38	2748372	Fusobacterium polymorphum
+GCF_002591545.1	current	Scaffold	99.13	50	2489425	Fusobacterium polymorphum
+GCF_002591555.1	current	Scaffold	99.84	22	2576233	Fusobacterium polymorphum
+GCF_002591585.1	current	Scaffold	98.81	68	2555193	Fusobacterium polymorphum
+GCF_002591645.1	current	Scaffold	98.65	43	2577563	Fusobacterium polymorphum
+GCF_002749995.1	current	Contig	97.94	3	2054883	Fusobacterium nucleatum
+GCF_002761915.1	current	Contig	98.41	2	2554714	Fusobacterium polymorphum
+GCF_002761935.1	current	Contig	98.08	4	2298437	Fusobacterium pseudoperiodonticum
+GCF_002761955.1	current	Contig	99.43	2	2413057	Fusobacterium pseudoperiodonticum
+GCF_002761995.1	current	Contig	98.23	34	2094695	Fusobacterium necrophorum
+GCF_002762005.1	current	Contig	99.52	112	2351018	Fusobacterium animalis
+GCF_002762015.1	current	Contig	99.52	150	2346246	Fusobacterium animalis
+GCF_002762025.1	current	Contig	98.23	35	2094200	Fusobacterium necrophorum
+GCF_002763595.1	current	Complete Genome	98	1	2222370	Fusobacterium pseudoperiodonticum
+GCF_002763625.1	current	Complete Genome	99.29	1	2372880	Fusobacterium pseudoperiodonticum
+GCF_002763695.1	current	Complete Genome	98.7	1	2651118	Fusobacterium pseudoperiodonticum
+GCF_002763735.1	current	Complete Genome	98.57	1	2324076	Fusobacterium pseudoperiodonticum
+GCF_002763775.1	current	Complete Genome	98.81	1	2216236	Fusobacterium pseudoperiodonticum
+GCF_002763815.1	current	Complete Genome	97.94	1	2273832	Fusobacterium pseudoperiodonticum
+GCF_002763875.1	current	Complete Genome	98.16	1	2477385	Fusobacterium pseudoperiodonticum
+GCF_002763915.1	current	Complete Genome	98.7	1	2643576	Fusobacterium pseudoperiodonticum
+GCF_002763925.1	current	Complete Genome	98.1	1	2291059	Fusobacterium pseudoperiodonticum
+GCF_002764055.1	current	Complete Genome	99.41	1	2087706	Fusobacterium nucleatum
+GCF_003019295.1	current	Complete Genome	98.5	1	2180101	Fusobacterium nucleatum
+GCF_003019315.1	current	Complete Genome	97.7	1	2716766	Fusobacterium mortiferum
+GCF_003019655.1	current	Complete Genome	99.37	2	3346458	Fusobacterium varium
+GCF_003019675.1	current	Complete Genome	98.41	1	3537675	Fusobacterium ulcerans
+GCF_003019695.1	current	Complete Genome	99.37	1	1678881	Fusobacterium gonidiaformans
+GCF_003019715.1	current	Complete Genome	92.29	1	2286018	Fusobacterium necrophorum
+GCF_003019755.1	current	Complete Genome	98.37	1	2541084	Fusobacterium periodonticum
+GCF_003019785.1	current	Complete Genome	99.05	1	2299539	Fusobacterium nucleatum
+GCF_003436335.1	current	Scaffold	99.37	131	3303637	Fusobacterium varium
+GCF_003438345.1	current	Scaffold	98.65	63	2657463	Fusobacterium mortiferum
+GCF_003463295.1	current	Scaffold	99.37	123	3598730	Fusobacterium ulcerans
+GCF_003470285.1	current	Scaffold	98.65	50	2564000	Fusobacterium mortiferum
+GCF_003470425.1	current	Scaffold	99.37	116	3309300	Fusobacterium varium
+GCF_003470805.1	current	Scaffold	99.13	100	2702339	Fusobacterium mortiferum
+GCF_003732505.1	current	Complete Genome	92.25	1	2135983	Fusobacterium necrophorum
+GCF_003732525.1	current	Complete Genome	98.28	1	2288480	Fusobacterium necrophorum
+GCF_003859915.1	current	Contig	99.21	76	2224456	Fusobacterium canifelinum
+GCF_008633215.1	current	Contig	94.44	41	2019333	Fusobacterium nucleatum
+GCF_008801775.1	current	Contig	93.08	26	2124940	Fusobacterium necrophorum
+GCF_009696105.1	current	Contig	98.65	43	2596868	Fusobacterium sp.
+GCF_010367435.1	current	Contig	96.98	74	2030655	Fusobacterium sp.
+GCF_012843705.1	current	Contig	98.77	39	2076834	Fusobacterium sp.
+GCF_014217355.1	current	Complete Genome	92.18	3	2378155	Fusobacterium hwasookii
+GCF_014217375.1	current	Complete Genome	100	2	2363187	Fusobacterium hwasookii
+GCF_014337255.1	current	Complete Genome	97.63	1	2072767	Fusobacterium hominis
+GCF_015552935.1	current	Scaffold	99.84	64	2452360	Fusobacterium sp.
+GCF_015555635.1	current	Scaffold	99.37	144	3289458	Fusobacterium varium
+GCF_016127595.1	current	Complete Genome	98.79	1	2425164	Fusobacterium canifelinum
+GCF_016724785.1	current	Complete Genome	99.37	1	2352222	Fusobacterium canifelinum
+GCF_016902335.1	current	Contig	95.33	538	2306985	Fusobacterium mortiferum
+GCF_016902555.1	current	Contig	94.48	611	2138530	Fusobacterium mortiferum
+GCF_018205305.1	current	Contig	96.98	162	2359844	Fusobacterium sp.
+GCF_018205335.1	current	Contig	97.46	159	2381083	Fusobacterium sp.
+GCF_018205345.1	current	Contig	97.46	156	2358515	Fusobacterium sp.
+GCF_018205395.1	current	Contig	97.46	158	2308497	Fusobacterium sp.
+GCF_018205455.1	current	Contig	97.46	158	2381072	Fusobacterium sp.
+GCF_018205515.1	current	Contig	97.46	165	2381452	Fusobacterium sp.
+GCF_018205555.1	current	Contig	97.46	159	2381213	Fusobacterium sp.
+GCF_018205575.1	current	Contig	97.46	158	2380839	Fusobacterium sp.
+GCF_018205755.1	current	Contig	97.46	158	2381595	Fusobacterium sp.
+GCF_018205855.1	current	Contig	97.46	158	2380661	Fusobacterium sp.
+GCF_018206035.1	current	Contig	96.98	161	2360362	Fusobacterium sp.
+GCF_018206065.1	current	Contig	96.92	162	2346590	Fusobacterium sp.
+GCF_018206095.1	current	Contig	97.46	160	2381423	Fusobacterium sp.
+GCF_018206215.1	current	Contig	96.92	161	2344029	Fusobacterium sp.
+GCF_018206505.1	current	Contig	91.19	35	2082099	Fusobacterium necrophorum
+GCF_018206575.1	current	Contig	97.46	163	2381779	Fusobacterium sp.
+GCF_018206655.1	current	Contig	97.46	158	2368606	Fusobacterium sp.
+GCF_018206885.1	current	Contig	96.92	153	2326054	Fusobacterium sp.
+GCF_019551945.1	current	Complete Genome	99.84	1	2287114	Fusobacterium hwasookii
+GCF_019552005.1	current	Complete Genome	99.55	1	2052554	Fusobacterium nucleatum
+GCF_019552045.1	current	Complete Genome	99.68	2	2526214	Fusobacterium polymorphum
+GCF_019552065.1	current	Complete Genome	98.73	1	2547341	Fusobacterium polymorphum
+GCF_019552085.1	current	Complete Genome	98.77	1	2515153	Fusobacterium animalis
+GCF_019552105.1	current	Complete Genome	99.9	1	2268559	Fusobacterium animalis
+GCF_019552125.1	current	Complete Genome	99.52	1	2490990	Fusobacterium animalis
+GCF_020590195.1	current	Contig	99.37	258	3701050	Fusobacterium ulcerans
+GCF_020593925.1	current	Contig	98.89	219	3662896	Fusobacterium ulcerans
+GCF_021531475.1	current	Contig	96.98	92	2016703	Fusobacterium perfoetens
+GCF_021531595.1	current	Contig	95.7	36	2055572	Fusobacterium perfoetens
+GCF_021531635.1	current	Contig	99.13	140	2716362	Fusobacterium mortiferum
+GCF_021531855.1	current	Contig	99.37	220	3355232	Fusobacterium varium
+GCF_021532115.1	current	Contig	99.13	83	2666488	Fusobacterium mortiferum
+GCF_022340145.1	current	Contig	95.86	54	2101367	Fusobacterium nucleatum
+GCF_022340165.1	current	Contig	96.25	27	2081686	Fusobacterium nucleatum
+GCF_024140205.1	current	Contig	99.34	32	2078835	Fusobacterium nucleatum
+GCF_024220095.1	current	Complete Genome	92.62	1	2443126	Fusobacterium polymorphum
+GCF_026089295.1	current	Contig	99.68	86	2481730	Fusobacterium simiae
+GCF_027666755.1	current	Scaffold	98.65	93	2739081	Fusobacterium mortiferum
+GCF_027669435.1	current	Scaffold	99.37	194	3269790	Fusobacterium varium
+GCF_027672075.1	current	Scaffold	99.37	246	3273531	Fusobacterium varium
+GCF_027682085.1	current	Scaffold	99.52	28	2339255	Fusobacterium polymorphum
+GCF_027692185.1	current	Scaffold	97.63	60	1979983	Fusobacterium hominis
+GCF_028561705.1	current	Contig	98.77	416	2430878	Fusobacterium simiae
+GCF_028621975.1	current	Complete Genome	99.06	1	2194806	Fusobacterium nucleatum
+GCF_028621995.1	current	Complete Genome	93.49	1	2057857	Fusobacterium nucleatum
+GCF_029846465.1	current	Contig	98.63	34	2134385	Fusobacterium nucleatum
+GCF_029894495.1	current	Contig	99.37	52	3675161	Fusobacterium sp.
+GCF_030180395.1	current	Contig	93.96	25	2108786	Fusobacterium necrophorum
+GCF_030180405.1	current	Contig	98.15	161	2322315	Fusobacterium necrophorum
+GCF_030180445.1	current	Contig	98.22	37	2225447	Fusobacterium necrophorum
+GCF_030180465.1	current	Contig	97.99	66	2185785	Fusobacterium necrophorum
+GCF_030180475.1	current	Contig	92.25	45	2074656	Fusobacterium necrophorum
+GCF_030180485.1	current	Contig	97	49	2185032	Fusobacterium necrophorum
+GCF_030180505.1	current	Contig	93.96	65	2148898	Fusobacterium necrophorum
+GCF_030180545.1	current	Contig	98.22	52	2223923	Fusobacterium necrophorum
+GCF_030180565.1	current	Contig	94.5	63	2240035	Fusobacterium necrophorum
+GCF_030180575.1	current	Contig	94.73	102	2011162	Fusobacterium necrophorum
+GCF_030180585.1	current	Contig	97.85	57	2215131	Fusobacterium necrophorum
+GCF_030180625.1	current	Contig	94.86	67	2104199	Fusobacterium necrophorum
+GCF_030180645.1	current	Contig	91.97	32	2075133	Fusobacterium necrophorum
+GCF_030180665.1	current	Contig	90.87	34	2036402	Fusobacterium necrophorum
+GCF_030180685.1	current	Contig	96.62	78	2087199	Fusobacterium necrophorum
+GCF_030180695.1	current	Contig	98.22	43	2224641	Fusobacterium necrophorum
+GCF_030180725.1	current	Contig	93.98	277	2075585	Fusobacterium necrophorum
+GCF_030180785.1	current	Contig	94.31	51	2018695	Fusobacterium necrophorum
+GCF_030180805.1	current	Contig	95.4	38	2083725	Fusobacterium necrophorum
+GCF_030180825.1	current	Contig	95.21	73	2174870	Fusobacterium necrophorum
+GCF_030180835.1	current	Contig	95.62	74	2179695	Fusobacterium necrophorum
+GCF_030180885.1	current	Contig	94.86	113	2114472	Fusobacterium necrophorum
+GCF_030180905.1	current	Contig	97.7	49	2257062	Fusobacterium necrophorum
+GCF_030180925.1	current	Contig	98.22	79	2138413	Fusobacterium necrophorum
+GCF_031191795.1	current	Complete Genome	98.89	1	2181492	Fusobacterium nucleatum
+GCF_035320945.1	current	Complete Genome	99.84	2	2456217	Fusobacterium polymorphum
+GCF_035321665.1	current	Complete Genome	100	1	2393600	Fusobacterium polymorphum
+GCF_035321705.1	current	Complete Genome	99.52	1	2471463	Fusobacterium polymorphum
+GCF_035321765.1	current	Complete Genome	99.43	2	2530294	Fusobacterium polymorphum
+GCF_035321985.1	current	Complete Genome	99.05	2	2521710	Fusobacterium polymorphum
+GCF_036323115.1	current	Complete Genome	99.18	1	2276335	Fusobacterium nucleatum
+GCF_036323155.1	current	Complete Genome	98.75	1	2139550	Fusobacterium nucleatum
+GCF_036323215.1	current	Complete Genome	97.7	1	2275970	Fusobacterium nucleatum
+GCF_036323255.1	current	Complete Genome	98.75	1	2140279	Fusobacterium nucleatum
+GCF_036323455.1	current	Complete Genome	99.18	1	2075724	Fusobacterium nucleatum
+GCF_036867555.1	current	Contig	99.37	145	3388962	Fusobacterium varium
+GCF_036907355.1	current	Contig	99.37	107	3393562	Fusobacterium varium
+GCF_037031305.1	current	Contig	99.44	73	2492662	Fusobacterium polymorphum
+GCF_037031325.1	current	Contig	99.68	44	2485417	Fusobacterium polymorphum
+GCF_037031345.1	current	Contig	99.21	57	2521390	Fusobacterium polymorphum
+GCF_037031365.1	current	Contig	98.65	98	2461708	Fusobacterium polymorphum
+GCF_037031385.1	current	Contig	99.21	56	2494547	Fusobacterium polymorphum
+GCF_037031405.1	current	Contig	99.76	65	2417794	Fusobacterium polymorphum
+GCF_037031425.1	current	Contig	99.05	60	2465564	Fusobacterium polymorphum
+GCF_037031435.1	current	Contig	99.37	108	2501855	Fusobacterium polymorphum
+GCF_037031465.1	current	Contig	99.29	67	2472401	Fusobacterium polymorphum
+GCF_037031485.1	current	Contig	99.05	61	2441139	Fusobacterium polymorphum
+GCF_037031505.1	current	Contig	100	73	2353439	Fusobacterium polymorphum
+GCF_037031525.1	current	Contig	99.05	118	2501920	Fusobacterium polymorphum
+GCF_037031545.1	current	Contig	100	68	2369350	Fusobacterium polymorphum
+GCF_037031565.1	current	Contig	100	82	2400841	Fusobacterium polymorphum
+GCF_037031585.1	current	Contig	99.13	84	2520737	Fusobacterium polymorphum
+GCF_037031605.1	current	Contig	99.37	87	2453538	Fusobacterium polymorphum
+GCF_037031625.1	current	Contig	99.13	93	2468913	Fusobacterium polymorphum
+GCF_037031645.1	current	Contig	100	84	2398919	Fusobacterium polymorphum
+GCF_037031665.1	current	Contig	100	66	2419148	Fusobacterium polymorphum
+GCF_037031685.1	current	Contig	99.6	103	2478828	Fusobacterium polymorphum
+GCF_037031705.1	current	Contig	99.13	40	2541488	Fusobacterium polymorphum
+GCF_037031725.1	current	Contig	99.21	128	2438129	Fusobacterium polymorphum
+GCF_037031745.1	current	Contig	100	38	2410451	Fusobacterium polymorphum
+GCF_037031765.1	current	Contig	99.21	90	2370200	Fusobacterium polymorphum
+GCF_037031785.1	current	Contig	99.29	31	2297930	Fusobacterium polymorphum
+GCF_037031805.1	current	Contig	98.65	50	2404413	Fusobacterium polymorphum
+GCF_037031825.1	current	Contig	99.52	44	2479145	Fusobacterium polymorphum
+GCF_037031845.1	current	Contig	99.21	87	2483202	Fusobacterium polymorphum
+GCF_037031865.1	current	Contig	99.43	79	2484630	Fusobacterium polymorphum
+GCF_037031885.1	current	Contig	99.52	47	2479821	Fusobacterium polymorphum
+GCF_037031905.1	current	Contig	99.43	79	2486950	Fusobacterium polymorphum
+GCF_037031925.1	current	Contig	99.76	73	2565436	Fusobacterium polymorphum
+GCF_037031945.1	current	Contig	99.43	74	2485084	Fusobacterium polymorphum
+GCF_037032145.1	current	Contig	99.52	44	2697209	Fusobacterium polymorphum
+GCF_037032165.1	current	Contig	99.44	78	2406459	Fusobacterium polymorphum
+GCF_037032185.1	current	Contig	98.81	93	2470402	Fusobacterium polymorphum
+GCF_037032205.1	current	Contig	99.21	94	2465628	Fusobacterium polymorphum
+GCF_037032225.1	current	Contig	99.44	61	2376880	Fusobacterium polymorphum
+GCF_037032245.1	current	Contig	99.13	89	2449935	Fusobacterium polymorphum
+GCF_037032265.1	current	Contig	100	25	2299920	Fusobacterium polymorphum
+GCF_037032275.1	current	Contig	98.61	71	2424007	Fusobacterium polymorphum
+GCF_037032305.1	current	Contig	99.44	75	2476953	Fusobacterium polymorphum
+GCF_037032325.1	current	Contig	99.52	73	2429767	Fusobacterium polymorphum
+GCF_037032345.1	current	Contig	99.21	86	2482521	Fusobacterium polymorphum
+GCF_037032365.1	current	Contig	99.76	37	2436957	Fusobacterium polymorphum
+GCF_037032385.1	current	Contig	100	39	2326516	Fusobacterium polymorphum
+GCF_037032405.1	current	Contig	99.67	53	2565650	Fusobacterium polymorphum
+GCF_037032425.1	current	Contig	98.49	80	2630670	Fusobacterium polymorphum
+GCF_037032445.1	current	Contig	99.52	44	2479751	Fusobacterium polymorphum
+GCF_037032465.1	current	Contig	99.21	75	2482797	Fusobacterium polymorphum
+GCF_037032485.1	current	Contig	98.69	87	2630186	Fusobacterium polymorphum
+GCF_037032505.1	current	Contig	99.76	83	2575338	Fusobacterium polymorphum
+GCF_037032525.1	current	Contig	99.43	85	2484602	Fusobacterium polymorphum
+GCF_037032545.1	current	Contig	99.05	57	2460226	Fusobacterium polymorphum
+GCF_037032565.1	current	Contig	100	65	2608923	Fusobacterium polymorphum
+GCF_037577715.1	current	Contig	93.85	3	2116737	Fusobacterium nucleatum
+GCF_037577975.1	current	Contig	90.7	7	2188711	Fusobacterium necrophorum
+GCF_037578025.1	current	Contig	97.53	4	2476946	Fusobacterium nucleatum
+GCF_037578495.1	current	Contig	99.37	2	3678620	Fusobacterium ulcerans
+GCF_037888955.1	current	Complete Genome	98.17	1	2209938	Fusobacterium animalis
+GCF_037888965.1	current	Complete Genome	99.37	1	2442222	Fusobacterium polymorphum
+GCF_037888975.1	current	Complete Genome	99.52	1	2365912	Fusobacterium animalis
+GCF_037888985.1	current	Complete Genome	95.33	3	2527742	Fusobacterium polymorphum
+GCF_037888995.1	current	Complete Genome	97.22	4	2495286	Fusobacterium animalis
+GCF_037889005.1	current	Complete Genome	98.37	1	2238677	Fusobacterium nucleatum
+GCF_037889015.1	current	Complete Genome	99.21	2	2278067	Fusobacterium animalis
+GCF_037889025.1	current	Complete Genome	94.4	1	2391569	Fusobacterium polymorphum
+GCF_037889035.1	current	Complete Genome	97.64	1	2286272	Fusobacterium animalis
+GCF_037889045.1	current	Complete Genome	94.09	1	2424816	Fusobacterium animalis
+GCF_037889055.1	current	Complete Genome	97.98	1	2307630	Fusobacterium nucleatum
+GCF_037889065.1	current	Complete Genome	92.71	1	2141381	Fusobacterium nucleatum
+GCF_037889075.1	current	Complete Genome	100	1	2186143	Fusobacterium canifelinum
+GCF_037889085.1	current	Complete Genome	97.43	1	2519163	Fusobacterium pseudoperiodonticum
+GCF_037889095.1	current	Complete Genome	93.58	1	2160860	Fusobacterium nucleatum
+GCF_037889105.1	current	Complete Genome	93.52	1	1909786	Fusobacterium nucleatum
+GCF_037889115.1	current	Complete Genome	94.24	1	2211312	Fusobacterium nucleatum
+GCF_037889125.1	current	Complete Genome	98.86	1	2268467	Fusobacterium nucleatum
+GCF_037889135.1	current	Complete Genome	93.35	1	2104048	Fusobacterium nucleatum
+GCF_037889145.1	current	Complete Genome	93.76	1	2052412	Fusobacterium nucleatum
+GCF_037889155.1	current	Complete Genome	94.19	1	2147387	Fusobacterium nucleatum
+GCF_037889165.1	current	Complete Genome	93.91	1	2060938	Fusobacterium nucleatum
+GCF_037889175.1	current	Complete Genome	98.37	1	2372993	Fusobacterium nucleatum
+GCF_037889185.1	current	Complete Genome	93.58	1	2107853	Fusobacterium nucleatum
+GCF_037889195.1	current	Complete Genome	93.5	1	2148184	Fusobacterium nucleatum
+GCF_037889205.1	current	Complete Genome	93.78	1	2142942	Fusobacterium nucleatum
+GCF_037889215.1	current	Complete Genome	94.37	1	2065444	Fusobacterium nucleatum
+GCF_037889225.1	current	Complete Genome	93.88	1	2080509	Fusobacterium nucleatum
+GCF_037889235.1	current	Complete Genome	99.02	1	2316559	Fusobacterium nucleatum
+GCF_037889245.1	current	Complete Genome	93.52	1	2108315	Fusobacterium nucleatum
+GCF_037889265.1	current	Complete Genome	93.13	1	2037865	Fusobacterium nucleatum
+GCF_037889285.1	current	Complete Genome	98.63	1	2465284	Fusobacterium nucleatum
+GCF_037889295.1	current	Complete Genome	98.2	1	2172570	Fusobacterium necrophorum
+GCF_037889305.1	current	Complete Genome	99.37	1	3506471	Fusobacterium varium
+GCF_037889325.1	current	Complete Genome	98.58	1	2328800	Fusobacterium nucleatum
+GCF_037889335.1	current	Complete Genome	93.57	2	2052086	Fusobacterium nucleatum
+GCF_037889345.1	current	Complete Genome	93.32	1	2038899	Fusobacterium nucleatum
+GCF_037889355.1	current	Complete Genome	98.27	1	2432756	Fusobacterium pseudoperiodonticum
+GCF_037889365.1	current	Complete Genome	93.52	1	2089824	Fusobacterium nucleatum
+GCF_037889375.1	current	Complete Genome	98.88	1	2326553	Fusobacterium nucleatum
+GCF_037890135.1	current	Complete Genome	98.38	1	2081548	Fusobacterium nucleatum
+GCF_037893335.1	current	Complete Genome	95.42	1	2504786	Fusobacterium animalis
+GCF_037893545.1	current	Complete Genome	93.73	1	2202499	Fusobacterium nucleatum
+GCF_037893695.1	current	Complete Genome	94.92	1	2447092	Fusobacterium polymorphum
+GCF_037893865.1	current	Complete Genome	99.37	1	2334368	Fusobacterium polymorphum
+GCF_037895375.1	current	Complete Genome	98.54	1	2134802	Fusobacterium nucleatum
+GCF_037896705.1	current	Complete Genome	98.41	2	2274778	Fusobacterium nucleatum
+GCF_037897415.1	current	Complete Genome	98.89	1	2588861	Fusobacterium animalis
+GCF_037897425.1	current	Complete Genome	99.76	1	2432266	Fusobacterium animalis
+GCF_037897485.1	current	Complete Genome	99.07	3	2439165	Fusobacterium animalis
+GCF_037897495.1	current	Complete Genome	98.89	1	2470512	Fusobacterium polymorphum
+GCF_037897505.1	current	Complete Genome	99.83	1	2188068	Fusobacterium animalis
+GCF_037897515.1	current	Complete Genome	98.89	1	2438255	Fusobacterium animalis
+GCF_037897535.1	current	Complete Genome	99.43	1	2222684	Fusobacterium animalis
+GCF_037897545.1	current	Complete Genome	99.05	3	2778608	Fusobacterium animalis
+GCF_037897555.1	current	Complete Genome	98.49	2	2492106	Fusobacterium polymorphum
+GCF_037897565.1	current	Complete Genome	98.73	1	2568135	Fusobacterium polymorphum
+GCF_037897635.1	current	Complete Genome	99.76	1	2521395	Fusobacterium polymorphum
+GCF_037897925.1	current	Complete Genome	99.68	3	2626081	Fusobacterium polymorphum
+GCF_037898185.1	current	Complete Genome	98.17	1	2752062	Fusobacterium polymorphum
+GCF_037899945.1	current	Complete Genome	97.89	1	2044556	Fusobacterium nucleatum
+GCF_037900345.1	current	Complete Genome	97.68	1	2180116	Fusobacterium nucleatum
+GCF_037900625.1	current	Complete Genome	99.37	3	2474009	Fusobacterium polymorphum
+GCF_037901015.1	current	Complete Genome	98.89	1	3792856	Fusobacterium varium
+GCF_037904225.1	current	Complete Genome	97.3	1	2194667	Fusobacterium nucleatum
+GCF_037904495.1	current	Complete Genome	98.65	1	2501678	Fusobacterium polymorphum
+GCF_037904575.1	current	Complete Genome	98.83	1	2579120	Fusobacterium animalis
+GCF_037904585.1	current	Complete Genome	98.61	1	2149566	Fusobacterium nucleatum
+GCF_037904595.1	current	Complete Genome	99.53	1	2311668	Fusobacterium animalis
+GCF_037904605.1	current	Complete Genome	98.49	3	2818639	Fusobacterium polymorphum
+GCF_037904615.1	current	Complete Genome	98.8	1	2128951	Fusobacterium nucleatum
+GCF_037904725.1	current	Complete Genome	98.97	1	2322909	Fusobacterium animalis
+GCF_037904935.1	current	Complete Genome	99.05	1	2500475	Fusobacterium polymorphum
+GCF_037905245.1	current	Complete Genome	99.76	2	2668481	Fusobacterium animalis
+GCF_037905975.1	current	Complete Genome	99.76	1	2526091	Fusobacterium polymorphum
+GCF_037906325.1	current	Complete Genome	99.13	2	2602652	Fusobacterium polymorphum
+GCF_037906355.1	current	Complete Genome	99.21	1	2341829	Fusobacterium animalis
+GCF_037906365.1	current	Complete Genome	98.57	1	2391664	Fusobacterium polymorphum
+GCF_037906395.1	current	Complete Genome	99.59	1	2187441	Fusobacterium animalis
+GCF_037906465.1	current	Complete Genome	99.11	1	2588850	Fusobacterium animalis
+GCF_037907055.1	current	Complete Genome	98.8	1	2291394	Fusobacterium animalis
+GCF_037908355.1	current	Complete Genome	98.48	1	2292958	Fusobacterium animalis
+GCF_037909675.1	current	Complete Genome	99.37	1	2142132	Fusobacterium animalis
+GCF_037911025.1	current	Complete Genome	98.74	1	2489800	Fusobacterium animalis
+GCF_037911815.1	current	Complete Genome	99.84	1	2134784	Fusobacterium animalis
+GCF_037911825.1	current	Complete Genome	98.18	3	2145498	Fusobacterium nucleatum
+GCF_037911835.1	current	Complete Genome	98.95	1	2161381	Fusobacterium nucleatum
+GCF_037911845.1	current	Complete Genome	99.19	1	2427097	Fusobacterium animalis
+GCF_037911855.1	current	Complete Genome	99.13	1	2328368	Fusobacterium animalis
+GCF_037911865.1	current	Complete Genome	99.41	1	2087702	Fusobacterium nucleatum
+GCF_037911875.1	current	Complete Genome	99.05	1	2413802	Fusobacterium animalis
+GCF_037911885.1	current	Complete Genome	99.37	1	2460084	Fusobacterium animalis
+GCF_037911895.1	current	Complete Genome	99.12	1	2431418	Fusobacterium polymorphum
+GCF_037911905.1	current	Complete Genome	98.43	1	2776034	Fusobacterium animalis
+GCF_037911915.1	current	Complete Genome	98.93	1	2658899	Fusobacterium animalis
+GCF_037911925.1	current	Complete Genome	99.43	2	2306212	Fusobacterium animalis
+GCF_037911935.1	current	Complete Genome	99.27	1	2762399	Fusobacterium animalis
+GCF_037911945.1	current	Complete Genome	100	1	2223019	Fusobacterium animalis
+GCF_037911955.1	current	Complete Genome	98.31	1	2430285	Fusobacterium animalis
+GCF_037911965.1	current	Complete Genome	100	1	2678339	Fusobacterium polymorphum
+GCF_037911975.1	current	Complete Genome	98.97	1	2336223	Fusobacterium animalis
+GCF_037911985.1	current	Complete Genome	98.33	2	2577327	Fusobacterium polymorphum
+GCF_037911995.1	current	Chromosome	98.81	1	2564515	Fusobacterium polymorphum
+GCF_037912005.1	current	Complete Genome	99.05	1	2504356	Fusobacterium polymorphum
+GCF_037912015.1	current	Complete Genome	98.65	4	2584315	Fusobacterium polymorphum
+GCF_037912025.1	current	Complete Genome	98.33	1	2315884	Fusobacterium animalis
+GCF_037912275.1	current	Complete Genome	99.21	1	2560460	Fusobacterium animalis
+GCF_037951365.1	current	Complete Genome	98.86	1	2211334	Fusobacterium nucleatum
+GCF_037952305.1	current	Complete Genome	98.96	1	2254946	Fusobacterium nucleatum
+GCF_037953125.1	current	Complete Genome	98.43	1	2188825	Fusobacterium nucleatum
+GCF_037953465.1	current	Chromosome	96.11	1	3775706	Fusobacterium varium
+GCF_037953935.1	current	Complete Genome	94.17	1	2055381	Fusobacterium nucleatum
+GCF_037954595.1	current	Complete Genome	93.23	1	2075339	Fusobacterium nucleatum
+GCF_037954885.1	current	Complete Genome	94.85	1	2100970	Fusobacterium nucleatum
+GCF_037955165.1	current	Complete Genome	94.05	1	2146718	Fusobacterium nucleatum
+GCF_037955445.1	current	Complete Genome	97.96	1	2200008	Fusobacterium nucleatum
+GCF_037955985.1	current	Chromosome	97.74	1	2142709	Fusobacterium necrophorum
+GCF_037956035.1	current	Complete Genome	98.89	1	3792893	Fusobacterium ulcerans
+GCF_037975335.1	current	Complete Genome	93.7	1	2188487	Fusobacterium nucleatum
+GCF_037993075.1	current	Complete Genome	98.16	1	2418422	Fusobacterium nucleatum
+GCF_040097185.1	current	Contig	99.37	193	3392906	Fusobacterium varium
+GCF_040199715.1	current	Scaffold	97.94	96	2306117	Fusobacterium sp.
+GCF_041027385.1	current	Contig	100	41	2276732	Fusobacterium animalis
+GCF_041027405.1	current	Contig	99.76	86	2348445	Fusobacterium animalis
+GCF_041027465.1	current	Contig	98.57	169	2427468	Fusobacterium animalis
+GCF_041027495.1	current	Contig	98.82	27	2236893	Fusobacterium nucleatum
+GCF_041027535.1	current	Contig	99.76	83	2347732	Fusobacterium animalis
+GCF_041433775.1	current	Contig	98.79	120	2637779	Fusobacterium sp.
+GCF_041433815.1	current	Contig	99.84	106	2579616	Fusobacterium periodonticum
+GCF_041520925.1	current	Contig	100	195	2556201	Fusobacterium animalis
+GCF_041520955.1	current	Contig	99.44	60	2497041	Fusobacterium animalis
+GCF_041521005.1	current	Contig	99.92	36	2263686	Fusobacterium animalis
+GCF_041537885.1	current	Contig	98.76	46	2216863	Fusobacterium nucleatum
+GCF_042851185.1	current	Contig	99.37	3	3863329	Fusobacterium ulcerans
+GCF_043420975.1	current	Contig	99.04	4	2193920	Fusobacterium nucleatum
+GCF_043421055.1	current	Contig	99.65	6	2463228	Fusobacterium animalis
+GCF_044987705.1	current	Contig	97.37	26	2021940	Fusobacterium sp.
+GCF_045159905.1	current	Complete Genome	99.92	1	2397821	Fusobacterium animalis
+GCF_045159915.1	current	Complete Genome	99.43	1	2588871	Fusobacterium animalis
+GCF_045159925.1	current	Complete Genome	98.13	1	2096563	Fusobacterium nucleatum
+GCF_045159935.1	current	Complete Genome	99.44	1	2239416	Fusobacterium animalis
+GCF_045159945.1	current	Complete Genome	98.23	1	2558877	Fusobacterium animalis
+GCF_045159955.1	current	Complete Genome	99.95	2	2394557	Fusobacterium animalis
+GCF_045159965.1	current	Complete Genome	97.92	1	2102167	Fusobacterium nucleatum
+GCF_045159975.1	current	Chromosome	99.05	2	2610783	Fusobacterium polymorphum
+GCF_045159985.1	current	Complete Genome	98.41	1	2341805	Fusobacterium animalis
+GCF_045159995.1	current	Complete Genome	98.81	3	2499187	Fusobacterium polymorphum
+GCF_048313075.1	current	Complete Genome	98.34	1	2322086	Fusobacterium nucleatum
+GCF_048313085.1	current	Complete Genome	99.84	1	2215450	Fusobacterium animalis
+GCF_048313155.1	current	Complete Genome	99.52	1	2552325	Fusobacterium polymorphum
+GCF_049380805.1	current	Contig	98.89	42	2005282	Fusobacterium watanabei
+GCF_049380825.1	current	Contig	98.89	41	2004759	Fusobacterium watanabei
+GCF_049380885.1	current	Contig	99.37	53	2087850	Fusobacterium watanabei
+GCF_049380895.1	current	Contig	98.89	92	2009578	Fusobacterium watanabei
+GCF_049380945.1	current	Contig	99.05	44	2012989	Fusobacterium watanabei
+GCF_049380985.1	current	Contig	98.89	34	2005769	Fusobacterium watanabei
+GCF_049381025.1	current	Contig	99.52	44	1951877	Fusobacterium watanabei
+GCF_049381045.1	current	Contig	98.89	48	2015742	Fusobacterium watanabei
+GCF_050219445.1	current	Complete Genome	92.61	4	2459333	Fusobacterium sp.
+GCF_050219895.1	current	Complete Genome	98.21	1	2416230	Fusobacterium animalis
+GCF_050231725.1	current	Complete Genome	92.17	1	1852981	Fusobacterium nucleatum
+GCF_050232215.1	current	Complete Genome	99.05	2	2547095	Fusobacterium polymorphum
+GCF_050232305.1	current	Complete Genome	95.15	1	2044855	Fusobacterium nucleatum
+GCF_050232845.1	current	Complete Genome	97.86	1	2149561	Fusobacterium nucleatum
+GCF_050233295.1	current	Complete Genome	98.47	1	2268482	Fusobacterium nucleatum
+GCF_050233405.1	current	Complete Genome	98.61	1	2149543	Fusobacterium nucleatum
+GCF_050233865.1	current	Complete Genome	97.59	1	2046037	Fusobacterium nucleatum
+GCF_050233995.1	current	Complete Genome	99.05	1	2299645	Fusobacterium nucleatum
+GCF_050920715.1	current	Complete Genome	98.89	1	2181504	Fusobacterium nucleatum
+GCF_050920725.1	current	Complete Genome	98.65	2	2456788	Fusobacterium polymorphum
+GCF_050994935.1	current	Complete Genome	97.99	1	2190104	Fusobacterium necrophorum
+GCF_051372185.1	current	Contig	95.55	74	2318507	Fusobacterium sp.
+GCF_052120955.1	current	Contig	99.13	81	2694059	Fusobacterium mortiferum
+GCF_052161735.1	current	Complete Genome	91.21	1	2147467	Fusobacterium necrophorum
+GCF_054696585.1	current	Contig	99.68	227	2481734	Fusobacterium polymorphum
+GCF_054696595.1	current	Contig	98.41	141	2537152	Fusobacterium pseudoperiodonticum
+GCF_054696625.1	current	Contig	99.52	475	2573545	Fusobacterium polymorphum
+GCF_054696645.1	current	Contig	99.44	63	2461785	Fusobacterium polymorphum
+GCF_054696665.1	current	Contig	99.05	59	2481928	Fusobacterium polymorphum
+GCF_054696675.1	current	Contig	99.76	274	2585322	Fusobacterium polymorphum
+GCF_054696705.1	current	Contig	99.68	72	2426209	Fusobacterium polymorphum
+GCF_054696725.1	current	Contig	99.29	69	2155954	Fusobacterium polymorphum
+GCF_054696735.1	current	Contig	99.21	375	2564493	Fusobacterium polymorphum
+GCF_054696765.1	current	Contig	99.68	55	2346299	Fusobacterium polymorphum
+GCF_054696785.1	current	Contig	99.68	457	2589869	Fusobacterium polymorphum
+GCF_054696805.1	current	Contig	99.44	496	2682470	Fusobacterium polymorphum
+GCF_054696825.1	current	Contig	99.68	57	2404434	Fusobacterium polymorphum
+GCF_054696845.1	current	Contig	99.68	55	2401478	Fusobacterium polymorphum
+GCF_054950215.1	current	Contig	98.89	87	3783732	Fusobacterium sp.
+GCF_054950235.1	current	Contig	99.37	129	3320048	Fusobacterium varium
+GCF_054950255.1	current	Contig	99.37	136	3320063	Fusobacterium varium
+GCF_054951205.1	current	Complete Genome	98.78	1	2220343	Fusobacterium pseudoperiodonticum
+GCF_054951215.1	current	Complete Genome	98.89	1	3751095	Fusobacterium sp.
+GCF_054951225.1	current	Complete Genome	99.37	1	3476254	Fusobacterium varium
+GCF_054951235.1	current	Complete Genome	98.89	3	3862362	Fusobacterium sp.
+GCF_054951245.1	current	Complete Genome	99.37	1	3434012	Fusobacterium varium
+GCF_054951255.1	current	Complete Genome	99.37	1	3401555	Fusobacterium varium
+GCF_055505125.1	current	Complete Genome	99.84	2	2377633	Fusobacterium hwasookii
+GCF_055637275.1	current	Scaffold	98.25	447	3231272	Fusobacterium sp.
+GCF_055694045.1	current	Complete Genome	99.77	1	2209464	Fusobacterium abscessus
+GCF_056312465.1	current	Complete Genome	99.38	1	2150023	Fusobacterium animalis
+GCF_056333145.1	current	Complete Genome	98.5	1	2180128	Fusobacterium nucleatum
+GCF_056531045.1	current	Complete Genome	98.91	3	2304003	Fusobacterium animalis
+GCF_056818205.1	current	Complete Genome	97.32	1	2022057	Fusobacterium massiliense
+GCF_056818395.1	current	Complete Genome	98.57	1	2471969	Fusobacterium animalis
+GCF_056818925.1	current	Complete Genome	96.66	1	2202885	Fusobacterium nucleatum
+GCF_056819095.1	current	Complete Genome	98.25	1	2480663	Fusobacterium pseudoperiodonticum
+GCF_056819735.1	current	Complete Genome	98.98	2	2715584	Fusobacterium animalis
+GCF_056820305.1	current	Complete Genome	98.53	1	2212444	Fusobacterium nucleatum
+GCF_056820395.1	current	Complete Genome	98.43	1	2321971	Fusobacterium nucleatum
+GCF_056820915.1	current	Complete Genome	99.31	1	2154940	Fusobacterium nucleatum
+GCF_056821035.1	current	Complete Genome	99.05	1	2460620	Fusobacterium polymorphum
+GCF_056821585.1	current	Complete Genome	99.24	1	2298773	Fusobacterium nucleatum
+GCF_056821655.1	current	Complete Genome	100	1	2195170	Fusobacterium polymorphum
+GCF_056822265.1	current	Complete Genome	99.25	1	2252498	Fusobacterium animalis
+GCF_056822855.1	current	Complete Genome	98.69	1	2443263	Fusobacterium polymorphum
+GCF_056822985.1	current	Complete Genome	99.84	1	2382176	Fusobacterium animalis
+GCF_056823495.1	current	Complete Genome	98.81	1	2184583	Fusobacterium nucleatum
+GCF_056823505.1	current	Complete Genome	98.49	2	2695634	Fusobacterium polymorphum
+GCF_056823575.1	current	Complete Genome	99.52	1	2379574	Fusobacterium polymorphum
+GCF_056823625.1	current	Complete Genome	97.78	2	2595850	Fusobacterium polymorphum
+GCF_056823635.1	current	Complete Genome	98.81	2	2300391	Fusobacterium animalis
+GCF_056823765.1	current	Complete Genome	99.76	1	2159957	Fusobacterium animalis
+GCF_056823795.1	current	Chromosome	99.01	1	2562968	Fusobacterium animalis
+GCF_057367795.2	current	Scaffold	97.46	66	2228449	Fusobacterium sp.
+GCF_057441655.1	current	Contig	91.85	27	2117270	Fusobacterium necrophorum
+GCF_057441675.1	current	Contig	91.78	26	2075592	Fusobacterium necrophorum
+GCF_057441715.1	current	Contig	90.54	18	2284287	Fusobacterium necrophorum
+GCF_057441735.1	current	Contig	90.54	22	2283517	Fusobacterium necrophorum
+GCF_057441755.1	current	Contig	92.27	34	2099608	Fusobacterium necrophorum
+GCF_057441775.1	current	Contig	92.27	26	2098566	Fusobacterium necrophorum
+GCF_057441795.1	current	Contig	91.42	28	2099794	Fusobacterium necrophorum
+GCF_057441815.1	current	Contig	90.54	20	2284163	Fusobacterium necrophorum
+GCF_057441835.1	current	Contig	91.78	25	2074037	Fusobacterium necrophorum
+GCF_057441855.1	current	Contig	92.43	20	2100202	Fusobacterium necrophorum
+GCF_057441875.1	current	Contig	91.78	26	2075261	Fusobacterium necrophorum
+GCF_057441895.1	current	Contig	90.19	21	2080427	Fusobacterium necrophorum
+GCF_057441915.1	current	Contig	93.96	20	2073151	Fusobacterium necrophorum
+GCF_057441935.1	current	Contig	91.78	25	2074029	Fusobacterium necrophorum
+GCF_057441955.1	current	Contig	91.78	24	2073667	Fusobacterium necrophorum
+GCF_057441975.1	current	Contig	91.78	27	2073754	Fusobacterium necrophorum
+GCF_057441995.1	current	Contig	92.18	18	2057858	Fusobacterium necrophorum
+GCF_057442015.1	current	Contig	91.9	25	2279393	Fusobacterium necrophorum
+GCF_057442055.1	current	Contig	92.69	28	2056525	Fusobacterium necrophorum
+GCF_057442075.1	current	Contig	91.33	16	2049345	Fusobacterium necrophorum
+GCF_057442095.1	current	Contig	92.18	15	2092643	Fusobacterium necrophorum
+GCF_057442115.1	current	Contig	91.19	17	2055311	Fusobacterium necrophorum
+GCF_057442135.1	current	Contig	93.04	16	2110557	Fusobacterium necrophorum
+GCF_057442155.1	current	Contig	90.46	22	1967926	Fusobacterium necrophorum
+GCF_057442175.1	current	Contig	92.18	15	2092932	Fusobacterium necrophorum
+GCF_057442195.1	current	Contig	92.43	20	2281282	Fusobacterium necrophorum
+GCF_057442215.1	current	Contig	92.71	26	2232505	Fusobacterium necrophorum
+GCF_057442235.1	current	Contig	93.59	29	2120851	Fusobacterium necrophorum
+GCF_057442255.1	current	Contig	93.59	25	2121712	Fusobacterium necrophorum
+GCF_057442275.1	current	Contig	92.48	24	2102517	Fusobacterium necrophorum
+GCF_057442295.1	current	Contig	92.29	21	2042195	Fusobacterium necrophorum
+GCF_057442335.1	current	Contig	92.71	25	2231422	Fusobacterium necrophorum
+GCF_057442355.1	current	Contig	94.14	25	2135463	Fusobacterium necrophorum
+GCF_057442375.1	current	Contig	90.3	24	2176893	Fusobacterium necrophorum
+GCF_057442395.1	current	Contig	90.3	22	2177009	Fusobacterium necrophorum
+GCF_057442415.1	current	Contig	90.3	20	2176175	Fusobacterium necrophorum
+GCF_057442435.1	current	Contig	95.85	20	2167073	Fusobacterium necrophorum
+GCF_057442475.1	current	Contig	92.18	19	2058565	Fusobacterium necrophorum
+GCF_057442495.1	current	Contig	93.04	19	2291235	Fusobacterium necrophorum
+GCF_057442515.1	current	Contig	92.18	18	2271575	Fusobacterium necrophorum
+GCF_057442535.1	current	Contig	94.14	25	2135613	Fusobacterium necrophorum
+GCF_057442555.1	current	Contig	92.37	27	2286622	Fusobacterium necrophorum
+GCF_057442575.1	current	Contig	92.37	25	2070408	Fusobacterium necrophorum
+GCF_057442595.1	current	Contig	95.21	20	2059804	Fusobacterium necrophorum
+GCF_057442615.1	current	Contig	94.14	22	2136208	Fusobacterium necrophorum
+GCF_057442635.1	current	Contig	92.37	27	2285595	Fusobacterium necrophorum
+GCF_057442655.1	current	Contig	92.37	28	2285884	Fusobacterium necrophorum
+GCF_057442675.1	current	Contig	95.21	20	2059319	Fusobacterium necrophorum
+GCF_057442695.1	current	Contig	93.04	17	2291325	Fusobacterium necrophorum
+GCF_057442715.1	current	Contig	92.48	23	2102737	Fusobacterium necrophorum
+GCF_057442735.1	current	Contig	93.04	20	2291286	Fusobacterium necrophorum
+GCF_057442745.1	current	Contig	92.48	24	2102656	Fusobacterium necrophorum
+GCF_057442775.1	current	Contig	90.29	29	1993825	Fusobacterium necrophorum
+GCF_057442795.1	current	Contig	92.55	28	2041194	Fusobacterium necrophorum
+GCF_057442815.1	current	Contig	90.54	19	2284644	Fusobacterium necrophorum
+GCF_057442835.1	current	Contig	90.54	20	2282113	Fusobacterium necrophorum
+GCF_057442855.1	current	Contig	92.94	19	2135040	Fusobacterium necrophorum
+GCF_057442865.1	current	Contig	92.37	23	2070321	Fusobacterium necrophorum
+GCF_057442895.1	current	Contig	91.9	25	2280236	Fusobacterium necrophorum
+GCF_057442935.1	current	Contig	91.15	19	2061349	Fusobacterium necrophorum
+GCF_057442955.1	current	Contig	91.15	14	2059277	Fusobacterium necrophorum
+GCF_057442985.1	current	Contig	90.61	31	1984116	Fusobacterium necrophorum
+GCF_057443015.1	current	Contig	91.27	24	2078155	Fusobacterium necrophorum
+GCF_057443045.1	current	Contig	92.48	23	2102666	Fusobacterium necrophorum
+GCF_057585585.1	current	Complete Genome	98.65	1	2715071	Fusobacterium mortiferum
+GCF_057585615.1	current	Complete Genome	95.73	7	2471469	Fusobacterium mortiferum
+GCF_057585635.1	current	Complete Genome	95.55	5	2339989	Fusobacterium mortiferum
+GCF_057667905.1	current	Contig	99.76	54	2507310	Fusobacterium polymorphum
+GCF_059067895.1	current	Complete Genome	98.81	1	2030139	Fusobacterium watanabei
+GCF_059078235.1	current	Complete Genome	99.68	1	2196148	Fusobacterium animalis
+GCF_059692515.1	current	Contig	98.1	11	2268510	Fusobacterium sp.
+GCF_061393015.1	current	Contig	97.17	31	3553341	Fusobacterium ulcerans
+GCF_062024731.1	current	Complete Genome	98.17	1	2800311	Fusobacterium animalis
+GCF_900095705.1	current	Scaffold	98.1	7	1809170	Fusobacterium massiliense
+GCF_900450765.1	current	Contig	97.22	5	2015236	Fusobacterium necrogenes
+GCF_900450795.1	current	Contig	99.34	3	2129752	Fusobacterium nucleatum
+GCF_900478315.1	current	Complete Genome	98.57	1	3539037	Fusobacterium ulcerans
+GCF_900683735.1	current	Complete Genome	98.89	1	3839419	Fusobacterium ulcerans
+GCF_901873395.1	current	Contig	97.05	136	2561874	Fusobacterium periodonticum
+GCF_901873415.1	current	Contig	98.37	36	2208650	Fusobacterium nucleatum
+GCF_902374215.2	current	Scaffold	99.76	80	2479455	Fusobacterium periodonticum
+GCF_902381645.1	current	Complete Genome	97.16	1	2268272	Fusobacterium nucleatum
+GCF_902386295.1	current	Contig	98.23	34	2094695	Fusobacterium necrophorum
+GCF_902387585.1	current	Contig	99.37	2	3346458	Fusobacterium varium
+GCF_902387645.1	current	Scaffold	98.17	80	2691446	Fusobacterium mortiferum
+GCF_903181465.1	current	Contig	98.65	4	2822577	Fusobacterium mortiferum
+GCF_964212675.1	current	Contig	97.77	29	2325419	Fusobacterium necrophorum
+GCF_964212685.1	current	Contig	94.18	39	2151216	Fusobacterium necrophorum
+GCF_964212695.1	current	Contig	95.5	30	2147881	Fusobacterium necrophorum
+GCF_964212705.1	current	Contig	98.2	29	2096648	Fusobacterium necrophorum
+GCF_964212725.1	current	Contig	92.25	32	2143465	Fusobacterium necrophorum
+GCF_964212735.1	current	Contig	95.25	31	2019570	Fusobacterium necrophorum
+GCF_964212745.1	current	Contig	95.2	22	2048951	Fusobacterium necrophorum
+GCF_964212755.1	current	Contig	96.93	21	2091970	Fusobacterium necrophorum
+GCF_964212765.1	current	Contig	98.28	24	2133553	Fusobacterium necrophorum
+GCF_964212775.1	current	Contig	98.2	47	2163295	Fusobacterium necrophorum
+GCF_964212795.1	current	Contig	93.88	28	2182286	Fusobacterium necrophorum
+GCF_964212815.1	current	Contig	98.22	31	2227022	Fusobacterium necrophorum
+GCF_964212825.1	current	Contig	98.2	35	2134135	Fusobacterium necrophorum
+GCF_964212835.1	current	Contig	90.78	86	2096976	Fusobacterium necrophorum
+GCF_964212845.1	current	Contig	98.28	31	2098632	Fusobacterium necrophorum
+GCF_964212855.1	current	Contig	93.97	41	2051612	Fusobacterium necrophorum
+GCF_964212865.1	current	Contig	93.96	37	2179893	Fusobacterium necrophorum
+GCF_964212885.1	current	Contig	98.28	21	2091380	Fusobacterium necrophorum
+GCF_964212895.1	current	Contig	98.28	37	2205497	Fusobacterium necrophorum
+GCF_964212905.1	current	Contig	98.22	28	2176189	Fusobacterium necrophorum
+GCF_964212915.1	current	Contig	92.39	33	2083570	Fusobacterium necrophorum
+GCF_964238755.1	current	Scaffold	99.92	26	2594817	Fusobacterium animalis
+GCF_964238805.1	current	Scaffold	98.41	147	3505533	Fusobacterium varium
+GCF_964238915.1	current	Scaffold	94.07	39	2057021	Fusobacterium nucleatum
+GCF_964239035.1	current	Scaffold	94.07	36	2056347	Fusobacterium nucleatum
+GCF_964241265.1	current	Contig	98.65	51	2632256	Fusobacterium mortiferum
+GCF_964241285.1	current	Contig	98.65	51	2632720	Fusobacterium mortiferum
+GCF_964250655.1	current	Scaffold	99.13	61	2677290	Fusobacterium mortiferum
+GCF_964259905.1	current	Scaffold	98.41	150	3490369	Fusobacterium varium
+GCF_964642115.1	current	Complete Genome	98	1	2166339	Fusobacterium nucleatum
+GCF_965119615.1	current	Complete Genome	99.52	1	1981216	Fusobacterium watanabei
+GCF_965217465.1	current	Contig	98.89	34	2005769	Fusobacterium watanabei
+GCF_965217475.1	current	Contig	98.89	42	2005282	Fusobacterium watanabei
+GCF_965217485.1	current	Contig	98.89	92	2009578	Fusobacterium watanabei
+GCF_965217495.1	current	Contig	99.05	44	2012989	Fusobacterium watanabei
+GCF_965217505.1	current	Contig	98.89	41	2004759	Fusobacterium watanabei
+GCF_965217515.1	current	Contig	99.37	53	2087850	Fusobacterium watanabei
+GCF_965217525.1	current	Contig	98.89	48	2015742	Fusobacterium watanabei
+GCF_965217535.1	current	Contig	99.52	44	1951877	Fusobacterium watanabei
+GCF_982726885.1	current	Contig	98.91	71	2255322	Fusobacterium animalis
+GCF_982727495.1	current	Contig	99.68	66	2449232	Fusobacterium polymorphum
+GCF_982727505.1	current	Contig	98.91	723	2665731	Fusobacterium animalis
+GCF_982727525.1	current	Contig	99.68	22	2417601	Fusobacterium polymorphum
+GCF_982728055.1	current	Contig	98.87	66	2248455	Fusobacterium animalis
+GCF_982728135.1	current	Contig	98.87	67	2248369	Fusobacterium animalis
+GCF_982755875.1	current	Contig	98.89	27	2112436	Fusobacterium nucleatum
+GCF_982756325.1	current	Contig	97.3	54	2229236	Fusobacterium animalis
+GCF_982758925.1	current	Contig	99.68	12	2410776	Fusobacterium polymorphum
+GCF_982759025.1	current	Contig	99.68	13	2404173	Fusobacterium polymorphum
+GCF_982759245.1	current	Contig	98.25	49	2170703	Fusobacterium pseudoperiodonticum
+GCF_988234395.1	current	Complete Genome	99.37	1	3372287	Fusobacterium varium
+GCF_988235655.1	current	Complete Genome	98.65	4	2621386	Fusobacterium mortiferum
+GCF_988239545.1	current	Complete Genome	99.37	1	3366791	Fusobacterium varium

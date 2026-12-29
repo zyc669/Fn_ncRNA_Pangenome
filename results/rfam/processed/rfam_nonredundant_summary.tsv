@@ -1,0 +1,13 @@
+metric	value
+input_hits	65841
+nonredundant_loci	53691
+assemblies	653
+families	71
+full_hits	61229
+truncated_hits	4612
+trunc_no	61229
+trunc_5prime	1950
+trunc_3prime	1523
+trunc_both	1139
+olp_none	49003
+olp_any	16838
